@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Maze</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: rgb(18, 3, 34);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 {
+            font-size: 40px;
+            color: rgb(227, 182, 255);
+            margin: 0 0 20px 0;
+        }
+        
+        .banner {
+            min-height: 90vh;                 /* at least 90% of the screen height */
+            padding: 140px 60px 60px 60px;    /* big top padding so the fixed header does not cover it */
+            background-size: cover;           /* the picture fills the whole box */
+            background-position: center;
+            box-shadow: 20px;
+            background-image: linear-gradient(rgba(18, 3, 34, 0.5), rgba(18, 3, 34, 0.5)), url('../images/penguinMazeBanner.png');
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 70px;
+            margin: 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .tagline {
+            font-size: 22px;
+            margin: 10px 0 30px 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .bannerButtons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .bannerButton {
+            padding: 12px 28px;
+            border-radius: 30px;
+            background-color: rgb(157, 96, 231);
+            color: rgb(46, 18, 71);
+            text-decoration: none;
+            font-weight: bolder;
+        }
+
+        .bannerButton:hover {
+            background-color: rgb(227, 182, 255);
+            color: rgb(18, 3, 34);
+        }
+
+        /* overvire and features*/
+        .overview {
+            display: grid;
+            grid-template-columns: 2fr 1fr;  
+            gap: 60px;
+            padding: 60px;
+        }
+
+
+        .overview ul {
+            line-height: 2;
+            padding-left: 20px;
+            padding-top: 50px;
+        }
+
+        /* small pills for the technologies */
+        .techs{
+            display: flex;
+        }
+        .techs p {
+            flex-direction: column;
+            gap: 20px;
+            padding: 4px 14px;
+            margin-right: 6px;
+            border-radius: 20px;
+            background-color: rgb(53, 15, 100);
+            color: rgb(227, 182, 255);
+            font-size: 14px;
+            transition: 0.4s ease;
+        }
+        .techs p:hover{
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+
+
+        .elements {
+            padding: 60px;
+        }
+
+        .cardList {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);   /* 3 cards in a row */
+            gap: 20px;
+        }
+
+        .card {
+            background-color: rgb(53, 15, 100);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: scale(1.05);
+        }
+
+        .card img {
+            height: 110px;          
+            margin: 5px;
+        }
+
+        .card p {
+            line-height: 1.5;
+            text-align: left;
+        }
+
+        .card strong {
+            color: rgb(227, 182, 255);
+        }
+
+        .gameplay {
+            padding: 60px;
+        }
+
+        .gameplay h2 {
+            text-align: center;
+        }
+
+        .gameplay video {
+            display: block;
+            width: 100%;
+            max-width: 900px;       
+            margin: 0 auto;         
+            border-radius: 20px;
+        }
+
+        @media (max-width: 800px) {
+            .banner {
+                padding: 140px 20px 40px 20px;
+            }
+
+            .banner h1 {
+                font-size: 40px;
+            }
+
+            .overview {
+                grid-template-columns: 1fr;        /* overview on top, features below */
+                padding: 30px 20px;
+                gap: 20px;
+            }
+
+            .elements {
+                padding: 30px 20px;
+            }
+
+            .cardList {
+                grid-template-columns: 1fr;        /* one card per row */
+            }
+
+            .gameplay {
+                padding: 30px 20px;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="../index.html"><img src="../images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="../index.html#aboutMe">About Me</a>
+            <a href="../index.html#skillsContent">Technical Skills</a>
+            <a href="https://github.com/dudiisss">GitHub</a>
+            <a href="../contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+    </div>
+    
+    <div class="banner">
+        <h1>Penguin Maze</h1>
+        <p class="tagline"> Break the walls. Dodge the bears. Escape the maze.</p>
+        <div class="bannerButtons">
+            <a class="bannerButton" href="#gameplay">Check the gameplay</a> 
+        </div>
+    </div>
+
+    <div class="overview">
+        <div class="overviewText">
+            <h2>OVERVIEW</h2>
+            <div class="techs">
+                <p>Windows Forms</p>
+                <p>C#</p>
+            </div>
+            <p>This game is a <strong>2D maze</strong> made with Windows Forms. You play as a penguin trying to find the right path through the maze without losing all your health to the polar bears and orcas.</p>
+            <p>My goal was to strengthen my object-oriented programming skills in C# and to learn how Windows Forms works.</p>
+            <p>I developed the game by myself in under two months. It was my first game made with Windows Forms.</p>
+        </div>
+
+        <div class="overviewFeatures">
+            <h2>FEATURES</h2>
+            <ul>
+                <li>Maze</li>
+                <li>Harmfull enemies</li>
+                <li>Collectible items</li>
+            </ul>
+        </div>
+
+    </div> 
+        
+    
+    <div class="elements">
+        <h2>Game elements</h2>
+
+        <div class="cardList">
+            <div class="card">
+                <img src="screenshots/fish.png" alt="Fish">
+                <img src="screenshots/crab.png" alt="Crab">
+                <p><strong>Collectibles:</strong> Collect the fish and the crabs hidden around the maze.</p>
+            </div>
+
+            <div class="card">
+                <img src="screenshots/hud.png" alt="Lives, breakable walls and stamina">
+                <p><strong>Your stats:</strong> Keep an eye on your lives, how many walls you can still break, and your stamina.</p>
+            </div>
+
+            <div class="card">
+                <img src="screenshots/bear.png" alt="Polar bear">
+                <img src="screenshots/orca.png" alt="Orca">
+                <p><strong>Enemies:</strong> Polar bears and orcas guard the maze. Stay away from them, or you will lose health.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="gameplay" id="gameplay">
+        <h2>Gameplay</h2>
+            <video autoplay muted loop playsinline>
+            <source src="../videos/penguinMazeGameplay.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+    <footer class="footer">
+        <div class="footerLinks">
+            <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+            <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+        </div>
+        <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+    </footer>
+    
+</body>
+</html>

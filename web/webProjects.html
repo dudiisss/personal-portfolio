@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Projects</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: rgb(18, 3, 34);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 {
+            font-size: 40px;
+            color: rgb(227, 182, 255);
+            margin: 0 0 20px 0;
+        }
+        
+        .banner {
+            min-height: 90vh;                 /* at least 90% of the screen height */
+            padding: 140px 60px 60px 60px;    /* big top padding so the fixed header doesnt cover it */
+            background-size: cover;           
+            background-position: center;
+            box-shadow: 20px;
+            background-image: linear-gradient(rgba(18, 3, 34, 0.5), rgba(18, 3, 34, 0.5)), url('../images/webBanner.png');
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 70px;
+            margin: 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .tagline {
+            font-size: 22px;
+            margin: 10px 0 30px 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .bannerButtons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .bannerButton {
+            padding: 12px 28px;
+            border-radius: 30px;
+            background-color: rgb(157, 96, 231);
+            color: rgb(46, 18, 71);
+            text-decoration: none;
+            font-weight: bolder;
+        }
+
+        .bannerButton:hover {
+            background-color: rgb(227, 182, 255);
+            color: rgb(18, 3, 34);
+        }
+
+        html {
+            scroll-padding-top: 100px;      /* so the fixed header doesn't cover the cards */
+        }
+
+        .webProjectsList {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);   
+            gap: 20px;
+            padding: 60px;
+        }
+
+        .webProject {
+            background-color: rgb(110, 83, 145);
+            color: rgb(245, 240, 255);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .webProject:hover {
+            transform: scale(1.07);
+        }
+
+        .webProject img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .webProjectName {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 14px 16px 4px;
+        }
+
+        .webProjectTech {
+            font-size: 14px;
+            color: rgb(224, 206, 235);
+            margin: 0 16px 14px;
+        }
+
+        .webProjectDetails {
+            margin: 0 16px 16px;
+            border-top: 1px solid rgba(214, 179, 239, 0.3);
+            padding-top: 12px;
+        }
+
+        .webProjectDesc {
+            margin-bottom: 10px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .webProjectLink a {
+            color: rgb(238, 220, 250);
+            background-color: rgb(75, 33, 130);
+            text-decoration: none;
+            padding: 8px;
+            border-radius: 8px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="../index.html"><img src="../images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="../index.html#aboutMe">About Me</a>
+            <a href="../index.html#skillsContent">Technical Skills</a>
+            <a href="https://github.com/dudiisss">GitHub</a>
+            <a href="../contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+    </div>
+    
+    <div class="banner">
+        <h1>Web Projects</h1>
+        <p class="tagline"> Explore some of my projects made in my <strong>Internet Programming </strong>class</p>
+        <div class="bannerButtons">
+            <a class="bannerButton" href="#webProjectsList">Start to explore</a> 
+        </div>
+    </div>
+
+    <div class="webProjectsList" id="webProjectsList">
+
+        <div class="webProject">
+            <img src="webScreenshots/form.png" alt="Form project screenshot">
+            <div class="webProjectName">Form</div>
+            <div class="webProjectTech">HTML · CSS</div>
+            <div class="webProjectDetails">
+                <div class="webProjectLink">
+                    <a href="webProj1/form.html">Explore this project</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="webProject">
+            <img src="webScreenshots/travelAgency.png" alt="Travel Agency project screenshot">
+            <div class="webProjectName">Travel Agency Website</div>
+            <div class="webProjectTech">HTML · CSS</div>
+            <div class="webProjectDetails">
+                <div class="webProjectLink">
+                    <a href="webProj2/travelAgency.html">Explore this project</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="webProject">
+            <img src="webScreenshots/webSiteSample.png" alt="Website sample screenshot">
+            <div class="webProjectName">Website sample</div>
+            <div class="webProjectTech">HTML · CSS</div>
+            <div class="webProjectDetails">
+                <div class="webProjectLink">
+                    <a href="webProj3/websiteSample.html">Explore this project</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footerLinks">
+            <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+            <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+        </div>
+        <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+    </footer>
+
+
+    
+</body>
+</html>

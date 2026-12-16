@@ -1,0 +1,24 @@
+.footer {
+    position: relative;     /* lets z-index work */
+    z-index: 10;            /* puts the footer above the hero GIF */
+    background-color: rgb(40, 8, 75);
+    text-align: center;
+    padding: 30px 20px;
+    color: rgb(212, 177, 234);
+    font-size: 14px;
+}
+
+.footerLinks {
+    margin-bottom: 12px;
+}
+
+.footerLinks a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+.footerLinks a:hover {
+    color: rgb(227, 182, 255);
+}

@@ -1,0 +1,269 @@
+
+
+        
+        /*------------ hero------------*/
+        .hero{
+            position: sticky;   
+            top: 0;  
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: url("../images/lis_GIF.gif") center / cover no-repeat;
+        }
+        .heroContent {
+            position: relative;
+            flex: 1;               /* fills whatever space is left under the header */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .hero::before { /* dark overlay so the text stays readable */
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.733);
+        }
+
+        .MainName{
+            font-size: clamp(40px, 9vw, 110px);   /* min, preferred, max */
+            text-align: center;
+            margin: 0;
+            font-weight: 900;
+        }
+        .myPosition{
+            font-size: clamp(20px, 3vw, 30px);
+            text-align: center;
+            margin: 0;
+        }
+
+        /*------------ abt me section ------------*/
+        .aboutMe{
+            position: relative;
+            z-index: 1;
+            background-color: rgb(18, 3, 34);
+            margin: 0;
+            min-height: 100vh;      
+            justify-content: center;
+            display: block;
+        }
+        
+        .abtMeContent{
+            display: flex;
+            padding: 180px;
+            height: 600px;
+        }
+        .myPicture{
+            align-self: top;
+        }
+
+        .myPicture img{
+            max-width: 400px;       
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            border-width: 2.5px;
+            border-style: double;
+            border-color: rgb(214, 179, 239);
+        }
+
+        .abtMeText{
+            color:white;
+            text-align: left;
+            text-align: top;
+            padding-left: 100px;
+        }
+
+        .abtMe{
+            color: rgb(227, 182, 255);
+            font-size: 12px;
+            font-weight: bold;
+            margin: none;
+            font-size: 15px;
+        }
+
+        .myTittle{
+            font-size: 65px;
+            margin: 5px;
+            font-weight: 600;
+        }
+
+        .briefIntroduction{
+            color: rgb(212, 177, 234);
+            font-size: larger;
+            width: 80%;
+        }
+
+        .briefSkills{
+            display: flex;
+            gap: 15px;
+            justify-content: left;
+            padding: 15px;
+        }
+
+        .miniCard{
+            border-radius: 12px;
+            border-color:rgb(223, 207, 243);
+            border-width: 1px;
+            border-style: solid;
+            padding: 10px;
+            background-color: rgba(83, 31, 142, 0.16);
+            transition: transform 0.3s ease;   /* smooth animation */
+            
+
+        }
+
+        .miniCard:hover{
+            transform: scale(1.2); 
+        }
+
+        .abtMeCards{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 30px;
+            padding: 180px;
+            justify-content: center;
+
+        }
+
+        .infoCard{
+            background-color: rgb(53, 15, 100);
+            height: 250px;
+            border-radius: 10px;
+            color: white;
+            padding: 35px;
+            transition: transform 0.3s ease;   /* smooth animation */
+
+        }
+        .infoCard:hover{
+            transform: scale(1.1); 
+
+        }
+        
+        .infoCard h4 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0;
+        }
+
+        .lightPurple{
+            background-color: rgb(155, 96, 228);
+            color: rgb(29, 6, 50);
+        }
+
+        /*---------- skills section ------------------*/    
+        .skillsContent{
+            background-color: rgb(64, 35, 99);
+            position: relative;
+            padding: 80px 250px 250px;   
+            display: flex;
+            flex-direction: column;
+            gap: 30px; 
+            color: rgb(194, 155, 240);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .skillsContent .mySkills p{
+            font-size: 64px;
+            font-weight: 800;
+            color: rgb(224, 201, 250);
+            display: flex;
+            justify-content: center;
+            margin: 0;         
+        }
+        /*--------------*/
+        .VideoGameDevelopmentSkills, .WebDevelopmentSkills, .TechnicalSkills{
+            display: flex;
+            gap: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            border-radius: 10px;
+            background-color: rgb(223, 207, 243);
+            padding: 20px;
+        }
+        .VGDS_text, .VGDS_img, .WDS_text, .WDS_img, .TS_text, .TS_img {
+            width: 50%;
+        }
+        .VGDS_img img, .WDS_img img, .TS_img img{
+            width: 100%;
+            height: 100%;
+            display: block;
+            border-radius: 10px;
+            
+        }
+        .VGDS_text li, .WDS_text li, .TS_text li {
+            font-size: 16px;
+            color: rgb(78, 30, 122);
+            font-weight: 550;
+            line-height: 35px;
+            
+        }
+        .VideoGameDevelopmentSkills h1, .WebDevelopmentSkills h1, .TechnicalSkills h1{
+            padding: 0px 6px 6px;
+            color: rgb(51, 9, 90);
+
+        }
+        .skillsContent p{
+            font-size: 25px;
+            text-align: left;
+            padding-left: none;
+            font-weight: bold;
+            color: rgb(51, 9, 90);
+        }
+
+        .VGDS_lists{
+            display: flex;
+        }
+        /* making it responsive */
+
+            @media (max-width: 900px) {
+                /* abt me section  */
+                .abtMeContent {
+                    flex-direction: column;
+                    height: auto;
+                    padding: 150px 20px 20px 20px;
+                }
+
+                .abtMeText {
+                    padding-left: 0;
+                }
+
+                .briefIntroduction {
+                    width: 100%;
+                }
+
+                .briefSkills {
+                    flex-wrap: wrap;
+                }
+
+                .myTittle {
+                    font-size: 36px;
+                }
+
+                /* 3 cards */
+                .abtMeCards {
+                    grid-template-columns: 1fr;
+                    padding: 20px;
+                }
+
+                .infoCard {
+                    height: auto;
+                }
+
+                /* skills section  */
+                .skillsContent {
+                    padding: 40px 16px;
+                }
+
+                .VideoGameDevelopmentSkills,
+                .WebDevelopmentSkills,
+                .TechnicalSkills {
+                    flex-direction: column;
+                }
+
+                .VGDS_text, .VGDS_img,
+                .WDS_text, .WDS_img,
+                .TS_text, .TS_img {
+                    width: 100%;
+                }
+        }

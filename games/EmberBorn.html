@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmberBorn Game</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            background-color: rgb(18, 3, 34);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 {
+            font-size: 40px;
+            color: rgb(227, 182, 255);
+            margin: 0 0 20px 0;
+        }
+        
+        .banner {
+            min-height: 90vh;                 /* at least 90% of the screen height */
+            padding: 140px 60px 60px 60px;    /* big top padding so the fixed header does not cover it */
+            background-size: cover;           
+            background-position: center;
+            box-shadow: 20px;
+            background-image: linear-gradient(rgba(18, 3, 34, 0.5), rgba(18, 3, 34, 0.5)), url('../images/emberBornBanner.png');
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 70px;
+            margin: 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .tagline {
+            font-size: 22px;
+            margin: 10px 0 30px 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .bannerButtons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .bannerButton {
+            padding: 12px 28px;
+            border-radius: 30px;
+            background-color: rgb(157, 96, 231);
+            color: rgb(46, 18, 71);
+            text-decoration: none;
+            font-weight: bolder;
+        }
+
+        .bannerButton:hover {
+            background-color: rgb(227, 182, 255);
+            color: rgb(18, 3, 34);
+        }
+
+        /* overvire and features*/
+        .overview {
+            display: grid;
+            grid-template-columns: 2fr 1fr;  
+            gap: 60px;
+            padding: 60px;
+        }
+
+
+        .overview ul {
+            line-height: 2;
+            padding-left: 20px;
+            padding-top: 50px;
+        }
+
+        /* small pills for the technologies */
+        .techs{
+            display: flex;
+        }
+        .techs p {
+            flex-direction: column;
+            gap: 20px;
+            padding: 4px 14px;
+            margin-right: 6px;
+            border-radius: 20px;
+            background-color: rgb(53, 15, 100);
+            color: rgb(227, 182, 255);
+            font-size: 14px;
+            transition: 0.4s ease;
+        }
+        .techs p:hover{
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+
+
+        /* screenshot from the game */
+        .gameScreenshots {
+            display: grid;
+            grid-template-columns: 2fr 1fr;   /* big picture on the left, small ones on the right */
+            gap: 20px;
+            padding: 0 60px;
+        }
+
+        .gameScreenshots img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;                /* crops the picture instead of stretching it */
+            border-radius: 12px;
+        }
+
+        .bigImage {
+            grid-row: span 2;                 /* the big picture uses 2 rows */
+        }
+
+
+        /*my contributions*/
+        .contributions {
+            padding: 60px;
+        }
+
+        .contributionList {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);   /* 4 cards side by side */
+            gap: 20px;
+        }
+
+        .contribution {
+            background-color: rgb(53, 15, 100);
+            border-radius: 12px;
+            border-radius: 20px;
+        }
+
+        .contribution video {
+            padding: 5px;
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            border-radius: 20px;
+        }
+
+        .contribution p {
+            padding: 0 16px 16px 16px;
+            line-height: 1.5;
+            font-size: 15px;
+        }
+
+        .contribution strong {
+            color: rgb(227, 182, 255);
+        }
+
+        @media (max-width: 800px) {
+            .banner {
+                padding: 140px 20px 40px 20px;
+            }
+
+            .banner h1 {
+                font-size: 40px;
+            }
+
+            .overview {
+                grid-template-columns: 1fr;        /* overview on top, features below */
+                padding: 30px 20px;
+                gap: 20px;
+            }
+
+            .gameScreenshots {
+                grid-template-columns: 1fr;        /* one picture per row */
+                padding: 0 20px;
+            }
+
+            .gameScreenshots img {
+                height: 220px;                     /* same height for every picture */
+            }
+
+            .bigImage {
+                grid-row: auto;                    /* no more double-height pictures */
+            }
+
+            .contributions {
+                padding: 30px 20px;
+            }
+
+            .contributionList {
+                grid-template-columns: 1fr;        /* one video card per row */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="../index.html"><img src="../images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="../index.html#aboutMe">About Me</a>
+            <a href="../index.html#skillsContent">Technical Skills</a>
+            <a href="https://github.com/dudiisss">GitHub</a>
+            <a href="../contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+    </div>
+    
+    <div class="banner">
+        <h1>EmberBorn</h1>
+        <p class="tagline"> Help our dragon Emby go back to his family</p>
+        <div class="bannerButtons">
+            <a class="bannerButton" href="https://gbng.itch.io/emberborn">Play the game at Itchi.io</a> 
+        </div>
+    </div>
+
+    <div class="overview">
+        <div class="overviewText">
+            <h2>OVERVIEW</h2>
+            <div class="techs">
+                <p>Unity</p>
+                <p>C#</p>
+                <p>3D</p>
+            </div>
+            <p>EmberBorn is a <strong>3D puzzle-platformer</strong> made in Unity. You play as Emby, a little dragon, and solve puzzles to find your way back to his family.</p>
+            <p>Our goal was to strengthen our Unity skills, implement a state-switching mechanic, and dig deeper into level design.</p>
+            <p>The game was developed by three second-year college students in a litlle under 4 months. It was our second game made in Unity.</p>
+        </div>
+
+        <div class="overviewFeatures">
+            <h2>FEATURES</h2>
+            <ul>
+                <li>3 levels</li>
+                <li>State-switching mechanic to solve environment puzzles</li>
+                <li>Abilities that unlock over time</li>
+                <li>Interactive objects</li>
+            </ul>
+        </div>
+
+    </div> 
+        
+    
+    <div class="gameScreenshots">
+        <img class="bigImage" src="screenshots/SC1_EmberBorn.png" alt="EmberBorn screenshot 1">
+        <img src="screenshots/SC2_EmberBorn.png" alt="EmberBorn screenshot 2">
+        <img src="screenshots/SC3_EmberBorn.png" alt="EmberBorn screenshot 3">
+        <img class="bigImage" src="screenshots/SC4_EmberBorn.png" alt="EmberBorn screenshot 4">
+        <img src="screenshots/SC5_EmberBorn.png" alt="EmberBorn screenshot 5">
+        <img src="screenshots/SC6_EmberBorn.png" alt="EmberBorn screenshot 6">
+
+    </div>
+    
+        <div class="contributions">
+            <h2>My contributions</h2>
+            
+            <div class="contributionList">
+                <div class="contribution">
+                    <video autoplay muted loop playsinline>
+                        <source src="../videos/emberBornMovement.mp4" type="video/mp4">
+                    </video>
+                <p><strong>Player movement:</strong> Programmed the character controls and the camera that follows the player.</p>
+            </div>
+
+            <div class="contribution">
+                <video autoplay muted loop playsinline>
+                    <source src="../videos/emberBornCave.mp4" type="video/mp4">
+                </video>
+                <p><strong>Cave level design:</strong> Built the cave, placed its objects and scripted the falling platforms.</p>
+            </div>
+
+            <div class="contribution">
+                <video autoplay muted loop playsinline>
+                    <source src="../videos/emberBornIce2.mp4" type="video/mp4">
+                </video>
+                <p><strong>Puzzle level design:</strong> Designed this level and its puzzles, using the character's states to drive the puzzle logic.</p>
+            </div>
+
+            <div class="contribution">
+                <video autoplay muted loop playsinline>
+                    <source src="../videos/emberBornIce3.mp4" type="video/mp4">
+                </video>
+                <p><strong>Maze level design:</strong> Created the maze and its logic. The player collects gems to find the way out and win the game.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footerLinks">
+            <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+            <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+        </div>
+        <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+    </footer>
+    
+</body>
+</html>

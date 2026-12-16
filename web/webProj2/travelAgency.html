@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment6</title>
+
+    <style>
+
+        body{
+            margin: 0;
+        }
+
+        /* Head section */
+        .headSection {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: navy;
+            height: 30px;
+            padding: 10px;
+            font-size: 12px;
+            
+            
+        }
+        .headSection h2, a {
+            text-decoration: none;
+            color: aliceblue;
+        }
+        
+        .headLinks{
+            display: flex;
+            gap: 20px;
+            
+        }
+
+        /* Discover section */
+        .discoverSection{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(145, 179, 243, 0.621);
+            height: 200px;
+            padding: 10px;
+        }
+
+        .discoverSection h1{
+            color: navy;
+        }
+
+        .discoverSection button{
+            color: white;
+            background-color: rgb(255, 115, 0);
+            border: none;
+            height: 25px;
+            border-radius: 7px;
+        }
+        .bigMountain{
+            width: 45%;                       
+            height: 150px;                    
+            display: flex;
+            justify-content: center;          
+            align-items: center;             
+            background-color: rgb(71, 169, 122);
+            border-radius: 7px;
+        }
+
+
+        /* Destinations section */
+        .destinationsSection{
+            padding: 20px;
+            background-color: rgb(236, 242, 247);
+            height: fit-content;
+
+        }
+        
+        .destinationsSection > h4 {
+            margin: 0;
+            padding: 30px;
+            color: navy;
+            text-align: center;
+            font-size: larger;
+        }
+        
+        .allDestCards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 216px;
+            flex: 0 0 216px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .cardPic {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 92px;
+            border-radius: 8px;
+            background-color: rgba(28, 199, 199, 0.781);
+            font-size: 30px;       
+        }
+
+        .cardInfo h4 {
+            color: navy;
+            font-size: large;
+        }
+
+        .cardInfo button {
+            color: white;
+            background-color: rgb(30, 30, 143);
+            border: none;
+            border-radius: 5px;
+            padding: 8px;
+        }
+
+        /* Reasons/Why section */
+        .whyTravellSection{
+            padding: 20px;
+            background-color: rgba(250, 225, 86, 0.726);
+            height:fit-content;
+        }
+        .whyTravellSection > h4{
+            margin: 0;
+            padding: 30px;
+            color: navy;
+            text-align: center;
+            font-size: larger;
+        }
+        .allWhyCards{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .whyCard {
+            flex: 1;                 
+            min-width: 200px;         
+            height: 150px;
+            box-sizing: border-box;   
+            display: flex;
+            flex-direction: column;
+            justify-content: center;   
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .whyCardPic{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+
+        .whyCard h4{
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+            font-size: medium;
+        }
+
+        .whyCard p{
+         margin: 0;
+         text-align: center;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class ="headSection">
+        <h2>Explore Canada</h2>
+
+        <div class="headLinks">
+
+            <a href="#"> Home</a>
+            <a href="#"> Destinations</a>
+            <a href="#"> Contact</a>
+            <a href="#"> Adventures</a>
+
+        </div>
+
+    </div>
+
+
+    <div class ="discoverSection">
+        
+        <div>
+            <h1>Discover your next Adventure</h1>
+            <p>Explore breathtaking landscapes, beautiful cities, and unforgettable memories across Canada</p>
+            <button>Start Exploring</button>
+        </div>
+
+        <div class="bigMountain">
+            <span style='font-size:100px;'>&#128507;</span>
+        </div>
+
+    </div>
+
+    <div class="destinationsSection">
+        
+        <h4>Popular Destinations</h4>
+        
+        <div class="allDestCards">
+
+            <div class="card">
+                <div class="cardPic">&#127755;</div>
+                <div class="cardInfo">
+                    <h4>Banff</h4>
+                    <p>Discover beautiful mountains, lakes and amazing hiking trails.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="cardPic">&#127754;</div>
+                <div class="cardInfo">
+                    <h4>Vancouver</h4>
+                    <p>Enjoy the combination of ocean, mountains and city life.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="cardPic">&#127809;</div>
+                <div class="cardInfo">
+                    <h4>Montreal</h4>
+                    <p>Experience culture, food, festival, etc..</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="cardPic">&#127970;</div>
+                <div class="cardInfo">
+                    <h4>Toronto</h4>
+                    <p>Visit Canada's largest city and discover its attractions.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="whyTravellSection">
+        <h4>Why travel with us?</h4>
+
+        <div class="allWhyCards">
+
+            <div class="whyCard"> 
+                <div class="whyCardPic">&#127757;</div>
+                <div class="whyCardInfo">
+                    <h4>Amazing Places</h4>
+                    <p>Discover unique and beautiful landscapes</p>
+                </div>
+            </div>
+
+            <div class="whyCard"> 
+                <div class="whyCardPic">&#129517;</div>
+                <div class="whyCardInfo">
+                    <h4>Great Adventures</h4>
+                    <p>Find exciting activities for every type of traveller</p>
+                </div>
+            </div>
+
+            <div class="whyCard"> 
+                <div class="whyCardPic">&#128248;</div>
+                <div class="whyCardInfo">
+                    <h4>Great Memories</h4>
+                    <p>Create experiences that you will remeber forever</p>
+                </div>
+            </div>
+
+            <div class="whyCard"> 
+                <div class="whyCardPic">&#129505;</div>
+                <div class="whyCardInfo">
+                    <h4>Enjoy Every Moment</h4>
+                    <p>take time to relax and enjoy your journey</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

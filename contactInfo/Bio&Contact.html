@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Info</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: rgb(18, 3, 34);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .contactMeInfoDiv{
+            min-height: 90vh;                 /* at least 90% of the screen height */
+            padding: 120px 180px 180px 180px; 
+            display: flex;
+            gap: 170px;
+        }
+        
+        .infoElement{
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            line-height: 1.5;
+        }
+        
+        .infoElementPNG img{
+            width: 45px;
+            height: 45px;
+            transition: 0.3s;
+        }
+
+        .infoElementPNG:hover{
+            transform: scale(1.2);;
+        }
+
+        .strong{
+            font-weight: bolder;
+            color: rgb(125, 43, 152);
+        }
+
+
+        /*form*/
+        .contactForm {
+            flex: 1;                           /* the form takes the rest of the space */
+            background-color: rgb(53, 15, 100);
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .contactForm h3 {
+            margin-top: 0;
+            color: rgb(227, 182, 255);
+        }
+
+        .contactForm label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .contactForm input, .contactForm textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            margin-bottom: 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .contactForm textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contactForm button {
+            padding: 12px 32px;
+            border: none;
+            border-radius: 30px;
+            background-color: rgb(155, 96, 228);
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contactForm button:hover {
+            background-color: rgb(227, 182, 255);
+            color: rgb(18, 3, 34);
+        }
+
+        @media (max-width: 800px) {
+            .contactMeInfoDiv {
+                flex-direction: column;            /* info on top, form below */
+                padding: 150px 20px 60px 20px;     /* big top padding for the 2-row header */
+                gap: 40px;
+            }
+
+            .infoElementDesc {
+                overflow-wrap: anywhere;           /* long email and LinkedIn text breaks into lines */
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="../index.html"><img src="../images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="../index.html#aboutMe">About Me</a>
+            <a href="../index.html#skillsContent">Technical Skills</a>
+            <a href="https://github.com/dudiisss">GitHub</a>
+            <a href="../contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+    </div>
+
+    <div class="contactMeInfoDiv">
+        <div class="contactText">
+            <h1>Contact me</h1>
+            <p>Want to work together or just say hi? Send me a message or find me online :)</p>
+            <div class="myInfo">
+
+                <div class="infoElement">
+                    <div class="infoElementPNG">
+                        <a href="#"><img src="nameIcon.png" alt="InfoName"></a>
+                    </div>
+                    <div class="infoElementDesc">
+                        <p><span class="strong">Full name: </span>Maria Eduarda Lourenço Chaves</p>
+                    </div>
+                </div>
+
+                <div class="infoElement">
+                    <div class="infoElementPNG">
+                        <a href="mailto:maeduarda.lchaves@gmail.com"><img src="emailIcon.png" alt="InfoEmail"></a>
+                    </div>
+                    <div class="infoElementDesc">
+                        <p><span class="strong">Email: </span>maeduarda.lchaves@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="infoElement">
+                    <div class="infoElementPNG">
+                        <a href="https://github.com/dudiisss"><img src="githubIcon.png" alt="InfoGithub"></a>
+                    </div>
+                    <div class="infoElementDesc">
+                        <p><span class="strong">GitHub: </span>github.com/dudiisss</p>
+                    </div>
+                </div>
+
+                <div class="infoElement">
+                    <div class="infoElementPNG">
+                        <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/"><img src="linkedinIcon.png" alt="InfoLinkedin"></a>
+                    </div>
+                    <div class="infoElementDesc">
+                        <p><span class="strong">Linkedin: </span>https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340</p>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class="contactForm">
+            <form action="mailto:maeduarda.lchaves@gmail.com" method="post" enctype="text/plain">
+                <h3>Send me a message</h3>
+
+                <label for="inputName">Full name</label>
+                <input type="text" name="inputName" id="inputName" placeholder="Your full name" required>
+
+                <label for="inputEmail">Email address</label>
+                <input type="email" name="inputEmail" id="inputEmail" placeholder="you@example.com" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" name="subject" id="subject" placeholder="What is this about?" required>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" placeholder="Write your mesage here" required></textarea>
+
+                <button type="submit">Send message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footerLinks">
+            <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+            <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+        </div>
+        <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+    </footer>
+
+</body>
+</html>

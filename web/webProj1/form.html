@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 3</title>
+
+    <style>
+        body{
+            font-family: -apple-system, Arial, sans-serif;
+            background: #f8f9fb;
+            margin: 0;
+            padding: 30px;
+        }
+        form{
+            max-width: 620px;
+            margin: auto;
+            background: #e78a8a80;
+            color: rgb(108, 3, 3);
+            padding: 24px;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h2, p{
+            text-align: center;
+        }
+        .name, .dateAge{
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        
+        .textBox, select{
+            padding: 5px;
+            border: 1px solid rgb(122, 8, 8);
+            border-radius: 8px;
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 9px;
+            background: #f8f9fb;
+        }
+        .submitButtons{
+            display: flex;
+            gap: 10px;
+        }
+        .feedbackButton{
+
+            background-color: rgb(174, 54, 35);
+            width: 50%;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            height: 30px;
+
+        }
+
+        .clearButton{
+            background-color: rgb(97, 81, 236);
+            width: 50%;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            height: 30px;
+
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <h2>Customer Feedback</h2>
+        <p>All fields marked * are required</p>
+
+        <div class="textInputs">
+
+            <div class="name">
+                <div class="firstName">
+                    <label>First Name *</label>
+                    <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="First Name"
+                    required
+                    class="textBox"
+    
+                    />
+                </div>
+    
+                <div class="lastName">
+                    <label>Last Name *</label>
+                    <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Last Name"
+                    required
+                    class="textBox"
+                    />
+                </div>
+            </div>
+
+            <br>
+    
+            <label>Email Address*</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@email.com"
+                required
+                class="textBox" />
+
+            <br><br>
+
+            <label>Website</label>
+            <input type="url"
+                id="url"
+                name="url"
+                placeholder="https://"
+                class="textBox"/>
+        </div>
+        
+            <br>
+
+        <label>Password</label>
+            <input type="password" 
+            required minlength="8" maxlength="20" 
+            placeholder="********" 
+            class="textBox"/>
+
+        <br><br>
+        
+        <div class="dateAge">
+            <div class="visitDate">
+                <label>Visit Date</label>
+                <input type="date" class="textBox">
+            </div>
+
+            <div class="ageDiv">
+                <label>Age</label>
+                <input type="number" class="textBox">
+            </div>
+        </div>
+
+        <br>
+
+        <label>How did you hear about us?</label>
+        <select name="knowUs" id="knowUs">
+            <option>-- Choose one option --</option>
+
+            <option>Friend</option>
+            <option>Family</option>
+            <option>Work</option>
+            <option>School</option>
+            <option>Other</option>
+        </select>
+
+        <br><br>
+
+        <div class="overAllRate">
+
+            <label>Overall Rating</label> <br>
+            
+                <input type="radio" name="rating" id="1" value="1">
+                <label for="1">1</label>
+
+                <input type="radio" name="rating" id="2" value="2">
+                <label for="2">2</label>
+
+                <input type="radio" name="rating" id="3" value="3">
+                <label for="3">3</label>
+                
+                <input type="radio" name="rating" id="4" value="4">
+                <label for="4">4</label>
+
+                <input type="radio" name="rating" id="5" value="5">
+                <label for="5">5</label>
+        </div>
+
+        <br>
+
+        <div class="likes">
+            <label>What did you like?</label><br>
+
+            <input type="checkbox" name="interests" id="service" value="service">
+                <label for="service">service</label>
+
+                <input type="checkbox" name="interests" id="price" value="price">
+                <label for="price">price</label>
+
+                <input type="checkbox" name="interests" id="quality" value="quality">
+                <label for="quality">quality</label>
+
+        </div>
+
+        <br>
+
+        <div class="uploadFile">
+            <label>Upload a photo</label><br>
+            <input type="file" class="textBox">
+        </div> 
+
+        <div class="additionalInfo">
+            <label>Coments</label><br>
+            <textarea placeholder="Comments..." class="textBox"></textarea>
+        </div>
+
+        <br>
+
+        <input type="checkbox" name="terms" id="terms">
+        <label>I agree to the</label>
+        <a href="#"> privacy policy</a>
+        <br><br>
+
+
+        <div class="submitButtons">
+            
+                <button class="feedbackButton">Send Feedback</button>    
+
+                <button class="clearButton">Clear</button>    
+            
+        </div>
+    </form>
+    
+
+</body>
+</html>

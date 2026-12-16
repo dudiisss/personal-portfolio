@@ -1,0 +1,97 @@
+        *{
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;            
+        }
+        
+        /*------------ header ------------*/
+        .header {
+            position: fixed;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px 60px;
+            color: rgb(223, 207, 243);
+            background-color: rgba(39, 5, 66, 0.425);
+            backdrop-filter: blur(5px);             
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;                           
+        }
+
+        
+        .leftTitle{
+            display: flex;
+        }
+
+        .leftTitle h4 {
+            font-weight: normal;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .avatar{
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            transition: transform 0.3s ease;   /* smooth animation */
+        }
+        .avatar:hover{
+            transform: scale(1.2);
+        }
+        .headerLinks {
+            display: flex;
+            gap: 30px;
+        }
+        .headerLinks a {
+            color: rgb(223, 207, 243);
+            text-decoration: none;
+            transition: transform 0.3s ease;   /* smooth animation */
+        }
+        .headerLinks a:hover {
+            text-decoration: underline;
+            color: rgb(93, 35, 148);
+            transform: scale(1.2);
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .portfolioButton{
+            height: 50px;
+            width: 150px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(223, 207, 243);
+            color: rgb(114, 22, 164);
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .portfolioButton:hover {
+            background-color: rgb(142, 96, 189);
+            transform: scale(1.2);
+            font-weight: bold;
+        }
+        .brandName{
+            margin-top: 5px;
+        }
+
+        @media (max-width: 800px) {
+        .header {
+            flex-wrap: wrap;            /* links go to a second row */
+            padding: 6px 16px;
+        }
+
+        .headerLinks {
+            order: 3;
+            width: 100%;
+            justify-content: center;
+            gap: 14px;
+            font-size: 14px;
+        }
+    }

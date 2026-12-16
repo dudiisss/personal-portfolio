@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/allProjects.css">
+    <link rel="stylesheet" href="css/footer.css">
+    
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="index.html"><img src="images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="index.html#aboutMe">About Me</a>                
+            <a href="index.html#skillsContent">Technical Skills</a>                
+            <a href="https://github.com/dudiisss">GitHub</a>
+            <a href="contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+        
+    </div>
+
+    <div class="hero">
+        <div class="heroContent">
+
+            <div class="introduceProjects">
+
+                <div class="myProjects">
+                    
+                    <div class="portfolioTitle"><p>PORTFOLIO</p></div>
+                    
+                    <div class="myProjects2"><p>My Projects</p></div>
+                    
+                    <p>Games build in Unreal, Unity, Windows Forms, JavaScript, plus some web projects I made in class.</p>
+                    
+                    <div class="filterGames">
+                        <button onclick="filterGames('all')">All</button>
+                        <button onclick="filterGames('Unreal')">Unreal</button>
+                        <button onclick="filterGames('Unity')">Unity</button>
+                        <button onclick="filterGames('C#')">C#</button>
+                        <button onclick="filterGames('JavaScript')">JavaScript</button>
+                        <button onclick="filterGames('Web')">Web Projects</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="gamesList" id="gamesList">
+
+                <div class="gameCard" data-category="Unreal">
+                    <img src="images/thewitchy.png" alt="Wizard's Apprentice screenshot">
+                    <div class="gameName">Wizard's Apprentice</div>
+                    <div class="gameEngine">Unreal Engine 5 · C++ · Blueprints</div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">Guide the Witch on a magical mission through the forest to deliver 
+                                                the Wizard's letter. Jump across tricky platforms and overcome 
+                                                every challenge on the way.
+                        </div>
+                        <div class="gamePage">
+                            <a href="games/TheWitchy.html">Explore this game</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gameCard" data-category="Unity">
+                    <img src="images/emberBorn.png" alt="EmberBorn screenshot">
+                    <div class="gameName">EmberBorn</div>
+                    <div class="gameEngine">Unity · C# </div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">Emby is a baby dragon who got separated from his family. Help him 
+                                                solve puzzles along the way and find the path back home.
+                        </div>
+                        <div class="gamePage">
+                            <a href="games/EmberBorn.html">Explore this game</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gameCard" data-category="Unity">
+                    <img src="images/spookyManor.png" alt="spookyManor screenshot">
+                    <div class="gameName">SpookyManor</div>
+                    <div class="gameEngine">Unity · C# </div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">You are trapped inside a haunted manor, and the only way out is to solve 
+                                                its puzzles. Stay quiet, stay quick and don't get caught by the monsters.
+                        </div>
+                        <div class="gamePage">
+                            <a href="games/SpookyManor.html">Explore this game</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gameCard" data-category="C#">
+                    <img src="images/penguinMaze.png" alt="spookyManor screenshot">
+                    <div class="gameName">Penguin Maze</div>
+                    <div class="gameEngine"> C# · WindowsForm </div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">Guide the penguin through a 2D maze and find the right path to the exit. 
+                                                Collect items along the way and avoid the polar bears and orcas.
+                        </div>
+                        <div class="gamePage">
+                            <a href="games/PenguinMaze.html">Explore this game</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gameCard" data-category="JavaScript">
+                    <img src="images/puzzleGame.png" alt="jsGame screenshot">
+                    <div class="gameName">JavaScript Game</div>
+                    <div class="gameEngine"> JavaScript · CSS5 · HTML3</div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">Slide the tiles, put the picture back together and finish the puzzle in as few turns as you can.</div>
+                        <div class="gamePage">
+                            <a href="games/jsGame.html">Explore this game</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gameCard" data-category="Web">
+                    <img src="images/web.png" alt="Web screenshot">
+                    <div class="gameName">Web Projects</div>
+                    <div class="gameEngine">CSS5 · HTML3</div>
+
+                    <div class="gameDetails">
+                        <div class="gameDesc">Take a look at some of my Web Projects that i built in my Web Programming class</div>
+                        <div class="gamePage">
+                            <a href="web/webProjects.html">Explore the projects</a>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+
+        
+        </div>
+
+    </div>
+
+    <footer class="footer">
+       <div class="footerLinks">
+           <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+           <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+           <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+       </div>
+       <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+   </footer>
+    
+   <script src="js/allProjects.js"></script>
+
+
+</body>
+</html>

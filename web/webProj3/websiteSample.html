@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment7</title>
+
+    <style>
+        
+
+        body{
+            margin: 0;
+            color: rgb(16, 20, 77);
+            display: grid;
+            grid-template-rows: 1fr repeat(3,270px) 1fr;
+        }
+
+        .header{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: rgb(16, 20, 77);
+
+            .websiteName{
+                text-align: left;
+                margin-left: 15px;
+                padding: 5px;
+
+                h3{
+                    color: aliceblue;
+                }
+            }
+
+            .headerLinks{
+                text-align: right;
+                padding: 20px;
+                gap: 15px;
+                a{
+                    color: aliceblue;
+                    text-decoration: none;
+                }
+                
+            }
+            
+            
+        }
+        
+        .firstPart{
+            padding: 20px;
+            text-align: center;
+            background-color: rgb(198, 205, 237);
+
+            
+            button{
+                height: 30px;
+                border-radius: 3px;
+                border: none;
+                background-color: orange;
+                font-weight: bold;
+
+            }
+        }
+
+        .secondPart{
+            background-color: rgba(209, 212, 212, 0.664);
+            height: fit-content;
+            padding: 20px;
+            
+            h2{
+                text-align: center;
+                padding-top: 15px;
+            }
+
+            .cardContainers{
+    
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
+            .card{
+                padding: 20px;
+                background-color: aliceblue;
+                text-align: center;
+                border-radius: 8px;
+            }
+        }
+
+        .thirdPart{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 30px;
+
+            .abtUs{
+                padding: 30px;
+                text-align: left;
+            }
+
+            .iconPC{
+                background-color: aliceblue;
+                border-radius: 10px;
+                text-align: right;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+
+        .footer{
+            background-color: rgb(16, 20, 77);
+            p{
+                text-align: center;
+                color: aliceblue;
+                font-size: small;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <div class="header">
+
+        <div class="websiteName"><h3>MyWebsite</h3></div>
+
+        <div class="headerLinks">
+            <a href="#">Home</a>
+            <a href="#">Service</a>
+            <a href="#">About</a>
+        </div>
+        
+
+    </div>
+
+    <div class="firstPart">
+        <h1>Welcome to My Website</h1>
+        <p>We help people learn new skills, build projects, 
+            and create amazing digital experiences</p>
+        <button>Explore Services</button>
+    </div>
+
+    <div class="secondPart">
+        <h2>Our Services</h2>
+
+        <div class="cardContainers">
+
+            <div class="card">
+                <h4>Web Design</h4>
+                <p>Create attractives, user-friendly, and responsive websites.</p>
+            </div>
+
+            <div class="card">
+                <h4>Development</h4>
+                <p>Build functional websites using HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h4>Support</h4>
+                <p>Get help improvoing your website and solving technical problems.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="thirdPart">
+
+        <div class="abtUs">
+            <h2>About Us</h2>
+            <p>Our goal is to make technology easier to understand. 
+                We focus on practival projects and effective learning</p>
+        </div>
+
+        <div class="iconPC">
+
+            <span style='font-size:100px;'>&#128187;</span>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>2026 MyWebsite. All rights reserved.</p>
+    </div>
+
+
+</body>
+</html>

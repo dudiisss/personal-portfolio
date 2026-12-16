@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wizard's Apprentice</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: rgb(18, 3, 34);
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h2 {
+            font-size: 40px;
+            color: rgb(227, 182, 255);
+            margin: 0 0 20px 0;
+        }
+        
+        .banner {
+            min-height: 90vh;                 
+            padding: 140px 60px 60px 60px;    
+            background-size: cover;           
+            background-position: center;
+            box-shadow: 20px;
+            background-image: linear-gradient(rgba(18, 3, 34, 0.5), rgba(18, 3, 34, 0.5)), url('../images/theWitchyBanner.png');
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 70px;
+            margin: 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .tagline {
+            font-size: 22px;
+            margin: 10px 0 30px 0;
+            color: rgb(247, 248, 249);
+        }
+
+        .bannerButtons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .bannerButton {
+            padding: 12px 28px;
+            border-radius: 30px;
+            background-color: rgb(155, 96, 228);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .bannerButton:hover {
+            background-color: rgb(227, 182, 255);
+            color: rgb(18, 3, 34);
+        }
+
+        .warning {
+            padding: 120px;
+            text-align: center;
+        }
+
+        .warning h1 {
+            font-size: 50px;
+            color: rgb(227, 182, 255);
+            margin: 0;
+        }
+
+        @media (max-width: 800px) {
+            .banner {
+                padding: 140px 20px 40px 20px;
+            }
+
+            .banner h1 {
+                font-size: 40px;
+            }
+
+            .warning {
+                padding: 60px 20px;                
+            }
+
+            .warning h1 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+    
+</head>
+<body>
+    <div class="header" id="hero">
+        <div class="leftTitle">
+            <div class="myAvatar">
+                <a href="../index.html"><img src="../images/avatar.png" alt="Avatar" class="avatar"></a>
+            </div>
+            <div class="brandName">
+                <h4><span class="bold">Eduarda</span>Lourenço</h4>
+            </div>
+
+        </div>
+
+        <div class="headerLinks">
+            <a href="../index.html#aboutMe">About Me</a>
+            <a href="../index.html#skillsContent">Technical Skills</a>
+            <a href="../GitHub.html">GitHub</a>
+            <a href="../contactInfo/Bio&Contact.html">Bio & Contact</a>
+        </div>
+
+        
+        
+    </div>
+
+    <div class="banner">
+        <h1>The Wizard's Apprentice</h1>
+        <p class="tagline">Help the witch deliver the letters</p>
+        <div class="bannerButtons">
+            <a class="bannerButton" href="#">Play the game at Itchi.io</a> 
+        </div>
+    </div>
+
+    <div class="warning">
+        <h1>This game is still under development...</h1>
+    </div>
+    
+    <footer class="footer">
+        <div class="footerLinks">
+            <a href="https://github.com/dudiisss" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/maria-eduarda-chaves-8a5007340/" target="_blank">LinkedIn</a>
+            <a href="mailto:maeduarda.lchaves@gmail.com">Email</a>
+        </div>
+        <p>© 2026 Eduarda Lourenço · Made with HTML, CSS and a lot of coffee</p>
+    </footer>
+</body>
+</html>
