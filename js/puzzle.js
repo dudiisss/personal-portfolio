@@ -7,7 +7,7 @@ var otherTile; //refers to the blank tile
 var turns = 0;
 
 //var imgOrder = ["../games/screenshots/1", "../games/screenshots/2", "../games/screenshots/3", "../games/screenshots/4", "../games/screenshots/5", "../games/screenshots/6", "../games/screenshots/7", "../games/screenshots/8", "../games/screenshots/9"];
-var imgOrder = ["../games/screenshots/4","../games/screenshots/2", "../games/screenshots/8","../games/screenshots/5","../games/screenshots/1", "../games/screenshots/6", "../games/screenshots/7",    "../games/screenshots/9", "../games/screenshots/3" ];
+var imgOrder = ["../games/screenshots/2","../games/screenshots/4", "../games/screenshots/8","../games/screenshots/5","../games/screenshots/1", "../games/screenshots/6", "../games/screenshots/7",    "../games/screenshots/9", "../games/screenshots/3" ];
 
 
 
@@ -29,7 +29,7 @@ window.onload = function(){ //will calculate the images into the puzzle board
             //adding drag functionality 
             tile.addEventListener("dragstart", dragStart); //when click an image to drag it
             tile.addEventListener("dragover", dragOver); //moving image around while being clicked
-            tile.addEventListener("dragonter", dragEnter); //when dragging an image onto another one
+            tile.addEventListener("dragenter", dragEnter); //when dragging an image onto another one
             tile.addEventListener("dragleave", dragLeave); //dragged image leaving another image
             tile.addEventListener("drop", dragDrop); //dragg an image over another, drop image
             tile.addEventListener("dragend", dragEnd); //after drag drop, swap two tiles
@@ -92,7 +92,7 @@ function dragEnd(){
         currTile.src = otherImg;
         otherTile.src = currImg;
 
-        turns =+ 1;
+        turns += 1;
         document.getElementById("turns").innerText = turns;
     }
 }
