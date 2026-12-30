@@ -1,0 +1,142 @@
+/* ===== Dark game theme. Loaded last, so it sits on top of the original styles ===== */
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap');
+
+:root{
+    --bg:#07020f; --panel:#130826; --panel2:#1b0c36;
+    --purple:#9b60e4; --lilac:#e3b6ff; --cyan:#5ef2ff;
+    --line:rgba(155,96,228,.35); --glow:0 0 22px rgba(155,96,228,.55);
+    --display:'Chakra Petch', Arial, Helvetica, sans-serif;
+}
+html{ scroll-behavior:smooth; scroll-padding-top:90px; }
+body{ background-color:var(--bg); color:#ece4f8; overflow-x:clip; }
+h1,h2,h3,h4,.MainName,.myTittle,.myProjects2 p,.gameName,.webProjectName,.mySkills p{ font-family:var(--display); }
+::selection{ background:var(--purple); color:#fff; }
+::-webkit-scrollbar{ width:10px; }
+::-webkit-scrollbar-track{ background:var(--bg); }
+::-webkit-scrollbar-thumb{ background:#4b2182; border-radius:10px; }
+a:focus-visible, button:focus-visible, .gameCard:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
+
+/* effects layer */
+#embers{ position:fixed; inset:0; pointer-events:none; z-index:900; }
+#xpBar{ position:fixed; top:0; left:0; height:3px; width:100%; transform-origin:left; transform:scaleX(0);
+        background:linear-gradient(90deg,var(--purple),var(--cyan)); box-shadow:0 0 12px var(--cyan); z-index:1100; }
+.reveal{ opacity:0; translate:0 40px; }
+.reveal.visible{ opacity:1; translate:0 0; transition:opacity .7s ease, translate .7s ease; }
+
+/* header and footer */
+.header{ background-color:rgba(10,2,22,.55); border-bottom:1px solid var(--line); transition:padding .3s, background-color .3s; }
+.header.scrolled{ padding-top:0; padding-bottom:0; background-color:rgba(7,2,15,.92); box-shadow:0 4px 24px rgba(155,96,228,.25); }
+.headerLinks a{ font-family:var(--display); text-transform:uppercase; letter-spacing:1px; font-size:14px; }
+.headerLinks a:hover{ color:var(--cyan); transform:translateY(-2px); font-weight:normal; text-shadow:0 0 10px var(--cyan); }
+.avatar{ border:2px solid var(--purple); box-shadow:var(--glow); }
+.leftTitle{ gap:14px; }            /* room between the avatar and the name */
+.avatar:hover{ transform:scale(1.1); }  /* grows 3.5px per side, so it never reaches the name */
+.footer{ background:#0b0318; border-top:1px solid var(--line); }
+
+/* buttons */
+.portfolioButton, .bannerButton, .contactForm button{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:1px;
+    border-radius:0; clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+    background:linear-gradient(110deg,#7a3fd0 40%,#e3b6ff 50%,#7a3fd0 60%); background-size:250% 100%; background-position:100% 0;
+    color:#fff; transition:background-position .5s, transform .2s;
+}
+.portfolioButton:hover, .bannerButton:hover, .contactForm button:hover{
+    background-color:transparent; background-position:0 0; color:#14052a; transform:translateY(-3px); }
+
+/* home hero */
+.MainName{ text-transform:uppercase; letter-spacing:2px; text-shadow:0 0 30px rgba(155,96,228,.8); }
+.MainName:hover{ animation:glitch .35s steps(2) 2; }
+.myPosition{ font-family:var(--display); color:var(--lilac); letter-spacing:3px; text-transform:uppercase; min-height:1.3em; }
+.myPosition.typing::after{ content:"_"; color:var(--cyan); animation:blink .8s steps(1) infinite; }
+.hero .heroCta{ margin-top:30px; padding:14px 34px; text-decoration:none; font-weight:bold; }
+@keyframes blink{ 50%{opacity:0;} }
+@keyframes glitch{
+    0%{ text-shadow:-4px 0 var(--cyan), 4px 0 #ff3df2; translate:2px 0; }
+    100%{ text-shadow:4px 0 var(--cyan), -4px 0 #ff3df2; translate:-2px 0; } }
+
+/* grid background on content sections */
+.aboutMe, .skillsContent, .projectsPage, .overview, .contactMeInfoDiv, .webProjectsList{
+    background-image:linear-gradient(rgba(155,96,228,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(155,96,228,.07) 1px,transparent 1px);
+    background-size:44px 44px;
+}
+.aboutMe{ background-color:var(--bg); }
+.skillsContent{ background-color:#0d041d; }
+.abtMe, .portfolioTitle p{ font-family:var(--display); letter-spacing:4px; color:var(--cyan); }
+.myPicture img{ border-radius:14px; box-shadow:var(--glow); }
+
+/* cards */
+.miniCard, .infoCard, .VideoGameDevelopmentSkills, .WebDevelopmentSkills, .TechnicalSkills,
+.gameCard, .webProject, .contribution, .card, .contactForm, .overviewFeatures{
+    background-color:var(--panel); border:1px solid var(--line); border-radius:10px;
+}
+.infoCard, .lightPurple{ color:#ece4f8; }
+.lightPurple{ background-color:var(--panel2); border-color:var(--cyan); }
+.infoCard h4{ color:var(--lilac); }
+.infoCard:hover, .gameCard:hover, .webProject:hover, .contribution:hover, .card:hover{ border-color:var(--lilac); box-shadow:var(--glow); }
+.miniCard:hover{ box-shadow:var(--glow); }
+.gameCard img{ transition:scale .5s, filter .5s; filter:saturate(.75) brightness(.85); }
+.gameCard:hover img, .gameCard.open img{ scale:1.08; filter:none; }
+.gameCard{ position:relative; }
+.gameName::before, .webProjectName::before{ content:"▸ "; color:var(--cyan); }
+
+/* skills panels */
+.skillsContent .mySkills p, .VideoGameDevelopmentSkills h1, .WebDevelopmentSkills h1, .TechnicalSkills h1{ color:#f1e6ff; }
+.skillsContent p{ color:var(--cyan); font-family:var(--display); }
+.VGDS_text li, .WDS_text li, .TS_text li{ color:#d9c5f5; transition:translate .2s, color .2s; }
+.VGDS_text li:hover, .WDS_text li:hover, .TS_text li:hover{ color:var(--cyan); translate:6px 0; }
+.skillsContent ul{ list-style:"◆  "; }
+.skillsContent li::marker{ color:var(--purple); }
+.skillsContent hr{ border:0; height:1px; background:linear-gradient(90deg,var(--purple),transparent); }
+
+/* projects page */
+.projectsPage{ background-color:var(--bg); }
+.filterGames button{ border-radius:4px; font-family:var(--display); text-transform:uppercase; cursor:pointer; }
+.filterGames button:hover{ transform:translateY(-3px); box-shadow:var(--glow); }
+.filterGames button.active{ background:var(--purple); color:#fff; box-shadow:var(--glow); }
+.gameCard.pop{ animation:pop .4s ease both; }
+@keyframes pop{ from{ opacity:0; scale:.85; } }
+
+/* detail pages */
+h2{ text-transform:uppercase; letter-spacing:2px; }
+.banner{ position:relative; }
+.banner::after{ content:""; position:absolute; inset:0; pointer-events:none;
+    background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.18) 3px 4px), linear-gradient(transparent 60%,var(--bg)); }
+.banner > *{ position:relative; z-index:1; }
+.banner h1{ text-transform:uppercase; text-shadow:0 0 30px rgba(155,96,228,.9); }
+.overviewFeatures{ padding:24px; align-self:start; }
+.overviewFeatures ul{ padding-top:0; }
+.techs p{ border:1px solid var(--line); border-radius:4px; }
+.gameScreenshots img{ cursor:zoom-in; transition:filter .3s, box-shadow .3s; }
+.gameScreenshots img:hover{ filter:brightness(1.15); box-shadow:var(--glow); }
+#lightbox{ position:fixed; inset:0; z-index:2000; background:rgba(3,0,8,.93); display:flex; align-items:center; justify-content:center; cursor:zoom-out; }
+#lightbox[hidden]{ display:none; }
+#lightbox img{ max-width:92vw; max-height:88vh; border:1px solid var(--lilac); box-shadow:var(--glow); }
+
+/* contact */
+.contactForm input, .contactForm textarea{ background:#0a0316; color:#fff; border:1px solid var(--line); }
+.contactForm input:focus, .contactForm textarea:focus{ outline:none; border-color:var(--cyan); box-shadow:0 0 12px rgba(94,242,255,.35); }
+.strong{ color:var(--lilac); }
+
+/* puzzle */
+#board{ border:2px solid var(--purple); box-shadow:var(--glow); width:454px; height:454px; }
+#board img{ cursor:pointer; transition:filter .2s; }
+#board img:hover{ filter:brightness(1.25); }
+#puzzleStatus{ text-align:center; font-family:var(--display); color:var(--cyan); min-height:1.5em; }
+#shuffleButton{ display:block; margin:0 auto; padding:12px 30px; border:0; cursor:pointer; font-weight:bold; }
+
+/* layout */
+@media (min-width:901px){
+    .abtMeContent{ height:auto; padding:140px 8vw 60px; align-items:center; }
+    .abtMeCards{ padding:40px 8vw 120px; }
+    .infoCard{ height:auto; min-height:220px; }
+    .skillsContent{ padding:90px 10vw 120px; }
+}
+@media (max-width:500px){
+    #board{ width:304px; height:304px; }
+    .myPicture img{ max-width:100%; }
+}
+
+@media (prefers-reduced-motion:reduce){
+    html{ scroll-behavior:auto; }
+    *, *::after{ animation:none !important; transition:none !important; }
+}

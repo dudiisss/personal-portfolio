@@ -95,6 +95,10 @@
             width: 80%;
         }
 
+        .unity{
+            background-color: aliceblue;
+        }
+
         .briefSkills{
             display: flex;
             gap: 15px;
